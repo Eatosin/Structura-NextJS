@@ -1,3 +1,9 @@
+> **Superseded and archived.** This is Structura v2, a January 2026 prototype that
+> streamed Gemini output through a Next.js route. The Vercel demo linked below is
+> offline. Development moved to a private agent skill; the maintained Python demo
+> is [Structura v1](https://github.com/Eatosin/Structura). The repository is kept
+> read-only as a record of the prototype, not as something to build on.
+
 <div align="center">
 
 # 🛡️ Structura V2 (Next.js Edition)
